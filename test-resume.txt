@@ -1,0 +1,26 @@
+John Doe
+Software Engineer
+
+EXPERIENCE
+Senior Software Engineer | Tech Corp | 2020-2024
+- Developed React applications with TypeScript
+- Built REST APIs using Node.js and Express
+- Worked with AWS cloud services
+- Led a team of 3 developers
+
+Software Engineer | StartupXYZ | 2018-2020
+- Created web applications using JavaScript
+- Implemented database designs with PostgreSQL
+- Collaborated with cross-functional teams
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | 2014-2018
+
+SKILLS
+- Programming: JavaScript, TypeScript, Python, Java
+- Frontend: React, Vue.js, HTML, CSS
+- Backend: Node.js, Express, Django
+- Databases: PostgreSQL, MongoDB, MySQL
+- Cloud: AWS, Azure
+- Tools: Git, Docker, Kubernetes
